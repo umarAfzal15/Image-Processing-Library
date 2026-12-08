@@ -1,0 +1,19 @@
+# Visual Studio cache, indices, and user state
+.vs/
+*.user
+*.suo
+*.db
+*.sqlite
+*.ipch
+*.vsidx
+
+# Build outputs
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.exe
+*.out
+*.ilk
+*.pdb
